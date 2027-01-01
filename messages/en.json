@@ -458,7 +458,13 @@
 		"emailPrefCustomerMessage": "Customer message",
 		"emailPrefCustomerMessageDesc": "When a customer sends a message",
 		"emailPrefTripDetailsUpdated": "Trip details updated",
-		"emailPrefTripDetailsUpdatedDesc": "When a customer updates departure date, time or flight number"
+		"emailPrefTripDetailsUpdatedDesc": "When a customer updates departure date, time or flight number",
+		"paymentPreferencesTitle": "Payment Methods",
+		"paymentPreferencesDesc": "Choose which payment methods you accept from customers.",
+		"paymentPrefCash": "Cash",
+		"paymentPrefCashDesc": "Customer pays the driver directly",
+		"paymentPrefCard": "Card",
+		"paymentPrefCardDesc": "Customer pays online by card"
 	},
 	"superAdmin": {
 		"backToDashboard": "Back to Dashboard",

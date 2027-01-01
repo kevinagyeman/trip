@@ -2092,6 +2092,7 @@ export namespace Prisma {
     brandColor: number
     coverPhotoUrl: number
     emailPreferences: number
+    paymentPreferences: number
     currency: number
     createdAt: number
     updatedAt: number
@@ -2155,6 +2156,7 @@ export namespace Prisma {
     brandColor?: true
     coverPhotoUrl?: true
     emailPreferences?: true
+    paymentPreferences?: true
     currency?: true
     createdAt?: true
     updatedAt?: true
@@ -2249,6 +2251,7 @@ export namespace Prisma {
     brandColor: string | null
     coverPhotoUrl: string | null
     emailPreferences: JsonValue | null
+    paymentPreferences: JsonValue | null
     currency: string
     createdAt: Date
     updatedAt: Date
@@ -2287,6 +2290,7 @@ export namespace Prisma {
     brandColor?: boolean
     coverPhotoUrl?: boolean
     emailPreferences?: boolean
+    paymentPreferences?: boolean
     currency?: boolean
     createdAt?: boolean
     updatedAt?: boolean
@@ -2314,12 +2318,13 @@ export namespace Prisma {
     brandColor?: boolean
     coverPhotoUrl?: boolean
     emailPreferences?: boolean
+    paymentPreferences?: boolean
     currency?: boolean
     createdAt?: boolean
     updatedAt?: boolean
   }
 
-  export type CompanyOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "name" | "slug" | "logoUrl" | "isActive" | "vat" | "address" | "country" | "website" | "phone" | "estimateNotice" | "bannerMessage" | "brandColor" | "coverPhotoUrl" | "emailPreferences" | "currency" | "createdAt" | "updatedAt", ExtArgs["result"]["company"]>
+  export type CompanyOmit<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = $Extensions.GetOmit<"id" | "name" | "slug" | "logoUrl" | "isActive" | "vat" | "address" | "country" | "website" | "phone" | "estimateNotice" | "bannerMessage" | "brandColor" | "coverPhotoUrl" | "emailPreferences" | "paymentPreferences" | "currency" | "createdAt" | "updatedAt", ExtArgs["result"]["company"]>
   export type CompanyInclude<ExtArgs extends $Extensions.InternalArgs = $Extensions.DefaultArgs> = {
     users?: boolean | Company$usersArgs<ExtArgs>
     tripRequests?: boolean | Company$tripRequestsArgs<ExtArgs>
@@ -2350,6 +2355,7 @@ export namespace Prisma {
       brandColor: string | null
       coverPhotoUrl: string | null
       emailPreferences: Prisma.JsonValue | null
+      paymentPreferences: Prisma.JsonValue | null
       currency: string
       createdAt: Date
       updatedAt: Date
@@ -2740,6 +2746,7 @@ export namespace Prisma {
     readonly brandColor: FieldRef<"Company", 'String'>
     readonly coverPhotoUrl: FieldRef<"Company", 'String'>
     readonly emailPreferences: FieldRef<"Company", 'Json'>
+    readonly paymentPreferences: FieldRef<"Company", 'Json'>
     readonly currency: FieldRef<"Company", 'String'>
     readonly createdAt: FieldRef<"Company", 'DateTime'>
     readonly updatedAt: FieldRef<"Company", 'DateTime'>
@@ -14532,6 +14539,7 @@ export namespace Prisma {
     brandColor: 'brandColor',
     coverPhotoUrl: 'coverPhotoUrl',
     emailPreferences: 'emailPreferences',
+    paymentPreferences: 'paymentPreferences',
     currency: 'currency',
     createdAt: 'createdAt',
     updatedAt: 'updatedAt'
@@ -15045,6 +15053,7 @@ export namespace Prisma {
     brandColor?: StringNullableFilter<"Company"> | string | null
     coverPhotoUrl?: StringNullableFilter<"Company"> | string | null
     emailPreferences?: JsonNullableFilter<"Company">
+    paymentPreferences?: JsonNullableFilter<"Company">
     currency?: StringFilter<"Company"> | string
     createdAt?: DateTimeFilter<"Company"> | Date | string
     updatedAt?: DateTimeFilter<"Company"> | Date | string
@@ -15069,6 +15078,7 @@ export namespace Prisma {
     brandColor?: SortOrderInput | SortOrder
     coverPhotoUrl?: SortOrderInput | SortOrder
     emailPreferences?: SortOrderInput | SortOrder
+    paymentPreferences?: SortOrderInput | SortOrder
     currency?: SortOrder
     createdAt?: SortOrder
     updatedAt?: SortOrder
@@ -15097,6 +15107,7 @@ export namespace Prisma {
     brandColor?: StringNullableFilter<"Company"> | string | null
     coverPhotoUrl?: StringNullableFilter<"Company"> | string | null
     emailPreferences?: JsonNullableFilter<"Company">
+    paymentPreferences?: JsonNullableFilter<"Company">
     currency?: StringFilter<"Company"> | string
     createdAt?: DateTimeFilter<"Company"> | Date | string
     updatedAt?: DateTimeFilter<"Company"> | Date | string
@@ -15121,6 +15132,7 @@ export namespace Prisma {
     brandColor?: SortOrderInput | SortOrder
     coverPhotoUrl?: SortOrderInput | SortOrder
     emailPreferences?: SortOrderInput | SortOrder
+    paymentPreferences?: SortOrderInput | SortOrder
     currency?: SortOrder
     createdAt?: SortOrder
     updatedAt?: SortOrder
@@ -15148,6 +15160,7 @@ export namespace Prisma {
     brandColor?: StringNullableWithAggregatesFilter<"Company"> | string | null
     coverPhotoUrl?: StringNullableWithAggregatesFilter<"Company"> | string | null
     emailPreferences?: JsonNullableWithAggregatesFilter<"Company">
+    paymentPreferences?: JsonNullableWithAggregatesFilter<"Company">
     currency?: StringWithAggregatesFilter<"Company"> | string
     createdAt?: DateTimeWithAggregatesFilter<"Company"> | Date | string
     updatedAt?: DateTimeWithAggregatesFilter<"Company"> | Date | string
@@ -16132,6 +16145,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -16156,6 +16170,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -16180,6 +16195,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -16204,6 +16220,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -16228,6 +16245,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -16249,6 +16267,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -16270,6 +16289,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -17466,6 +17486,7 @@ export namespace Prisma {
     brandColor?: SortOrder
     coverPhotoUrl?: SortOrder
     emailPreferences?: SortOrder
+    paymentPreferences?: SortOrder
     currency?: SortOrder
     createdAt?: SortOrder
     updatedAt?: SortOrder
@@ -19876,6 +19897,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -19899,6 +19921,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -19938,6 +19961,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -19961,6 +19985,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -20152,6 +20177,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -20175,6 +20201,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -20426,6 +20453,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -20449,6 +20477,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -20655,6 +20684,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -20678,6 +20708,7 @@ export namespace Prisma {
     brandColor?: string | null
     coverPhotoUrl?: string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: string
     createdAt?: Date | string
     updatedAt?: Date | string
@@ -20910,6 +20941,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -20933,6 +20965,7 @@ export namespace Prisma {
     brandColor?: NullableStringFieldUpdateOperationsInput | string | null
     coverPhotoUrl?: NullableStringFieldUpdateOperationsInput | string | null
     emailPreferences?: NullableJsonNullValueInput | InputJsonValue
+    paymentPreferences?: NullableJsonNullValueInput | InputJsonValue
     currency?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
     updatedAt?: DateTimeFieldUpdateOperationsInput | Date | string

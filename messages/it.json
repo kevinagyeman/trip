@@ -461,7 +461,13 @@
 		"emailPrefCustomerMessage": "Messaggio cliente",
 		"emailPrefCustomerMessageDesc": "Quando un cliente invia un messaggio",
 		"emailPrefTripDetailsUpdated": "Dettagli viaggio aggiornati",
-		"emailPrefTripDetailsUpdatedDesc": "Quando un cliente aggiorna la data di partenza, l'orario o il numero di volo"
+		"emailPrefTripDetailsUpdatedDesc": "Quando un cliente aggiorna la data di partenza, l'orario o il numero di volo",
+		"paymentPreferencesTitle": "Metodi di Pagamento",
+		"paymentPreferencesDesc": "Scegli quali metodi di pagamento accetti dai clienti.",
+		"paymentPrefCash": "Contanti",
+		"paymentPrefCashDesc": "Il cliente paga direttamente l'autista",
+		"paymentPrefCard": "Carta",
+		"paymentPrefCardDesc": "Il cliente paga online con carta"
 	},
 	"superAdmin": {
 		"backToDashboard": "Back to Dashboard",

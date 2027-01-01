@@ -8,6 +8,10 @@ import {
 	EMAIL_PREFERENCE_DEFAULTS,
 	type EmailPreferences,
 } from "@/server/email-preferences";
+import {
+	PAYMENT_PREFERENCE_DEFAULTS,
+	type PaymentPreferences,
+} from "@/server/payment-preferences";
 import { TRPCError } from "@trpc/server";
 import { z } from "zod";
 
@@ -157,6 +161,38 @@ export const companyRouter = createTRPCRouter({
 			return ctx.db.company.update({
 				where: { id: companyId },
 				data: { emailPreferences: input },
+			});
+		}),
+
+	// ADMIN: Get own company payment preferences
+	getPaymentPreferences: adminProcedure.query(async ({ ctx }) => {
+		const companyId = ctx.session.user.companyId;
+		if (!companyId) return PAYMENT_PREFERENCE_DEFAULTS;
+
+		const company = await ctx.db.company.findUnique({
+			where: { id: companyId },
+			select: { paymentPreferences: true },
+		});
+
+		const stored = (company?.paymentPreferences ??
+			{}) as Partial<PaymentPreferences>;
+		return { ...PAYMENT_PREFERENCE_DEFAULTS, ...stored };
+	}),
+
+	// ADMIN: Update own company payment preferences
+	updatePaymentPreferences: adminProcedure
+		.input(
+			z.object({
+				cashEnabled: z.boolean(),
+				cardEnabled: z.boolean(),
+			}),
+		)
+		.mutation(async ({ ctx, input }) => {
+			const companyId = ctx.session.user.companyId;
+			if (!companyId) throw new TRPCError({ code: "FORBIDDEN" });
+			return ctx.db.company.update({
+				where: { id: companyId },
+				data: { paymentPreferences: input },
 			});
 		}),
 
