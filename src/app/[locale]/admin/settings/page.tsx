@@ -7,6 +7,7 @@ import { CompanyDetailsForm } from "@/app/_components/admin/company-details-form
 import { DriversManager } from "@/app/_components/admin/drivers-manager";
 import { EmailPreferencesForm } from "@/app/_components/admin/email-preferences-form";
 import { EstimateNoticeForm } from "@/app/_components/admin/estimate-notice-form";
+import { PaymentPreferencesForm } from "@/app/_components/admin/payment-preferences-form";
 import { SectionCard } from "@/app/_components/ui/section-card";
 import { env } from "@/env";
 import { auth } from "@/server/auth";
@@ -99,6 +100,11 @@ export default async function AdminSettingsPage({
 				{session.user.role !== "SUPER_ADMIN" && (
 					<SectionCard title={t("emailPreferencesTitle")}>
 						<EmailPreferencesForm />
+					</SectionCard>
+				)}
+				{session.user.role !== "SUPER_ADMIN" && (
+					<SectionCard title={t("paymentPreferencesTitle")}>
+						<PaymentPreferencesForm />
 					</SectionCard>
 				)}
 				<SectionCard title={t("changeEmailTitle")} subtitle={t("emailNotice")}>

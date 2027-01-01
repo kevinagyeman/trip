@@ -137,6 +137,7 @@ exports.Prisma.CompanyScalarFieldEnum = {
   brandColor: 'brandColor',
   coverPhotoUrl: 'coverPhotoUrl',
   emailPreferences: 'emailPreferences',
+  paymentPreferences: 'paymentPreferences',
   currency: 'currency',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
